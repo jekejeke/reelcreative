@@ -1,0 +1,110 @@
+import type { TemplateDefinition } from "@/types/template-definition";
+
+/**
+ * Minimal Quote
+ * Centered text on a clean solid/gradient background.
+ * Perfect for quote posts, announcements, or text-only content.
+ */
+export const minimalQuote: TemplateDefinition = {
+  id: "starter_minimal_quote",
+  name: "Minimaal Citaat",
+  baseWidth: 1080,
+  baseHeight: 1080,
+  background: {
+    type: "gradient",
+    direction: "135deg",
+    stops: ["#1a1a2e 0%", "#16213e 50%", "#0f3460 100%"],
+  },
+  layers: [
+    // Decorative quotation mark
+    {
+      id: "s4_quote_mark",
+      name: "Aanhalingsteken",
+      type: "text",
+      visible: true,
+      locked: false,
+      opacity: 15,
+      x: 5,
+      y: 10,
+      width: 30,
+      height: 25,
+      binding: "custom",
+      customText: "\u201C",
+      fontType: "heading",
+      fontSize: 300,
+      fontWeight: 700,
+      color: "#ffffff",
+      textAlign: "left",
+      lineHeight: 1,
+    },
+    // Main quote / header text
+    {
+      id: "s4_header",
+      name: "Titel",
+      type: "text",
+      visible: true,
+      locked: false,
+      opacity: 100,
+      x: 12,
+      y: 30,
+      width: 76,
+      height: 30,
+      binding: "headerText",
+      fontType: "heading",
+      fontSize: 48,
+      fontWeight: 600,
+      color: "#ffffff",
+      textAlign: "center",
+      lineHeight: 1.3,
+    },
+    // Accent divider
+    {
+      id: "s4_divider",
+      name: "Scheidingslijn",
+      type: "shape",
+      visible: true,
+      locked: false,
+      opacity: 100,
+      x: 42,
+      y: 64,
+      width: 16,
+      height: 0.3,
+      shape: "rectangle",
+      fill: "#e67e22",
+      borderRadius: 2,
+    },
+    // Subtitle / attribution
+    {
+      id: "s4_subtext",
+      name: "Ondertitel",
+      type: "text",
+      visible: true,
+      locked: false,
+      opacity: 100,
+      x: 15,
+      y: 68,
+      width: 70,
+      height: 10,
+      binding: "subText",
+      fontType: "body",
+      fontSize: 24,
+      fontWeight: 400,
+      color: "#aaaacc",
+      textAlign: "center",
+      lineHeight: 1.4,
+    },
+    // Logo bottom center
+    {
+      id: "s4_logo",
+      name: "Logo",
+      type: "logo",
+      visible: true,
+      locked: false,
+      opacity: 50,
+      x: 38,
+      y: 90,
+      width: 24,
+      height: 5,
+    },
+  ],
+};

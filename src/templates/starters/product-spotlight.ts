@@ -1,0 +1,120 @@
+import type { TemplateDefinition } from "@/types/template-definition";
+
+/**
+ * Product Spotlight
+ * Product image prominently at the top with feature text below.
+ * Great for product announcements, deals, or feature highlights.
+ */
+export const productSpotlight: TemplateDefinition = {
+  id: "starter_product_spotlight",
+  name: "Product Spotlight",
+  baseWidth: 1080,
+  baseHeight: 1080,
+  background: {
+    type: "solid",
+    color: "#ffffff",
+  },
+  layers: [
+    // Colored accent bar at the top
+    {
+      id: "s5_topbar",
+      name: "Accentbalk",
+      type: "shape",
+      visible: true,
+      locked: false,
+      opacity: 100,
+      x: 0,
+      y: 0,
+      width: 100,
+      height: 3,
+      shape: "rectangle",
+      fill: "#e67e22",
+      borderRadius: 0,
+    },
+    // Product image
+    {
+      id: "s5_image",
+      name: "Product foto",
+      type: "image",
+      visible: true,
+      locked: false,
+      opacity: 100,
+      x: 15,
+      y: 8,
+      width: 70,
+      height: 48,
+      binding: "userImage",
+      objectFit: "contain",
+      borderRadius: 12,
+    },
+    // Bottom section background
+    {
+      id: "s5_bottombg",
+      name: "Ondervlak",
+      type: "shape",
+      visible: true,
+      locked: false,
+      opacity: 100,
+      x: 0,
+      y: 58,
+      width: 100,
+      height: 42,
+      shape: "rectangle",
+      fill: "#1a1a2e",
+      borderRadius: 0,
+    },
+    // Header text
+    {
+      id: "s5_header",
+      name: "Titel",
+      type: "text",
+      visible: true,
+      locked: false,
+      opacity: 100,
+      x: 8,
+      y: 62,
+      width: 84,
+      height: 14,
+      binding: "headerText",
+      fontType: "heading",
+      fontSize: 46,
+      fontWeight: 700,
+      color: "#ffffff",
+      textAlign: "center",
+      lineHeight: 1.2,
+    },
+    // Subtext / features
+    {
+      id: "s5_subtext",
+      name: "Ondertitel",
+      type: "text",
+      visible: true,
+      locked: false,
+      opacity: 100,
+      x: 10,
+      y: 78,
+      width: 80,
+      height: 10,
+      binding: "subText",
+      fontType: "body",
+      fontSize: 24,
+      fontWeight: 400,
+      color: "#cccccc",
+      textAlign: "center",
+      lineHeight: 1.5,
+    },
+    // Logo bottom center
+    {
+      id: "s5_logo",
+      name: "Logo",
+      type: "logo",
+      visible: true,
+      locked: false,
+      opacity: 70,
+      x: 36,
+      y: 92,
+      width: 28,
+      height: 4,
+    },
+  ],
+};

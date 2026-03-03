@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 39 35% 93%;
+    --foreground: 30 15% 18%;
+    --card: 40 30% 97%;
+    --card-foreground: 30 15% 18%;
+    --popover: 40 30% 97%;
+    --popover-foreground: 30 15% 18%;
+    --primary: 14 60% 58%;
+    --primary-foreground: 40 30% 97%;
+    --secondary: 35 25% 90%;
+    --secondary-foreground: 30 15% 18%;
+    --muted: 35 20% 90%;
+    --muted-foreground: 30 10% 50%;
+    --accent: 14 55% 92%;
+    --accent-foreground: 14 60% 40%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 40 30% 97%;
+    --border: 35 20% 85%;
+    --input: 35 20% 85%;
+    --ring: 14 60% 58%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+
+  input,
+  textarea,
+  [role="combobox"] {
+    background-color: hsl(0 0% 100%) !important;
+  }
+}
